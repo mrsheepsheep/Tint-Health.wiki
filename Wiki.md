@@ -1,4 +1,3 @@
-# Wiki
 This small wiki will help you understanding how the plugin works.
 
 # Modes
