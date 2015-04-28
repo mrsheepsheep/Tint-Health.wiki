@@ -34,10 +34,10 @@ Subcommands are:
 * toggle - Enables / Disables your tint.
 
 # Permissions
-tinthealth.* gives you full access to the plugin (reload, toggle and fade).
-tinthealth.reload allows you to use /tinthealth reload
-tinthealth.toggle allows you to use /tinthealth toggle
-tinthealth.fade allows a player to fade his tint (if enabled in the config).
+* tinthealth.* gives you full access to the plugin (reload, toggle and fade).
+* tinthealth.reload allows you to use /tinthealth reload
+* tinthealth.toggle allows you to use /tinthealth toggle
+* tinthealth.fade allows a player to fade his tint (if enabled in the config).
 
 # Developer API
 I developed a simple developer API to implement Tint Health in other plugins. Please look at the [THAPI class](https://github.com/mrsheepsheep/Tint-Health/blob/master/src/fr/mrsheepsheep/tinthealth/THAPI.java) for more information.
