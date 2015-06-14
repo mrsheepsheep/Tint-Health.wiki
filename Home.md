@@ -42,3 +42,6 @@ Subcommands are:
 # Developer API
 I developed a simple developer API to implement Tint Health in other plugins. Please look at the [THAPI class](https://github.com/mrsheepsheep/Tint-Health/blob/master/src/fr/mrsheepsheep/tinthealth/THAPI.java) for more information.
 PM me on Spigot if you implemented Tint Health in your plugin !
+
+# Debug mode
+You can enable debug mode in the configuration file to send debug messages in the console. Use this if you cannot see the tint, before reporting a bug.
